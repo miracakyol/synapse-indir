@@ -2,7 +2,7 @@
 
 Synapse'in Windows uygulaması. Arkadaşlarınla aynı anda video izlemek, sesli konuşmak ve oyun oynarken bile kısılmadan ekran paylaşmak için.
 
-Web sürümü: https://synapse-three-alpha-69.vercel.app
+Web sürümü: https://synapseofficial.com
 
 ## İndir
 1. Sağdaki **Releases** bölümünden en yeni sürümü aç.
